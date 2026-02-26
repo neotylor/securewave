@@ -1,0 +1,53 @@
+{
+  "name": "securewave",
+  "version": "1.0.0",
+  "description": "SecureWave: Lightweight encryption & decryption library for Node.js, React, and Next.js. AES-256, cross-platform, easy-to-use crypto.",
+  "type": "module",
+  "main": "./dist/index.node.js",
+  "module": "./dist/index.browser.js",
+  "types": "./dist/index.browser.d.ts",
+  "exports": {
+    ".": {
+      "types": "./dist/index.browser.d.ts",
+      "browser": "./dist/index.browser.js",
+      "import": "./dist/index.browser.js",
+      "default": "./dist/index.browser.js",
+      "node": "./dist/index.node.js",
+      "require": "./dist/index.node.js"
+    }
+  },
+  "files": [
+    "dist"
+  ],
+  "keywords": [
+    "encryption",
+    "decryption",
+    "crypto",
+    "AES",
+    "Node.js",
+    "React",
+    "Next.js",
+    "secure",
+    "data security"
+  ],
+  "author": "npm_master",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/neotylor/securewave.git"
+  },
+  "bugs": {
+    "url": "https://github.com/neotylor/securewave/issues"
+  },
+  "homepage": "https://github.com/neotylor/securewave#readme",
+  "scripts": {
+    "build": "rimraf dist && tsc",
+    "prepare": "npm run build",
+    "test": "echo \"No tests yet\""
+  },
+  "devDependencies": {
+    "typescript": "^5.3.3",
+    "rimraf": "^5.0.5",
+    "@types/node": "^20.11.0"
+  }
+}
